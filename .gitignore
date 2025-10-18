@@ -1,0 +1,9 @@
+.idea
+node_modules
+dist*
+auth
+tmp
+auth/*.js
+auth/*.mjs
+auth/*.json
+auth/*.conf

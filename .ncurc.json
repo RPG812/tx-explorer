@@ -1,0 +1,8 @@
+{
+  "reject": [
+    "vue",
+    "vue-loader",
+    "vue-router",
+    "vue-template-compiler"
+  ]
+}
